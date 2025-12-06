@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# ComfyUI
+ComfyUI/
+!ComfyUI/.gitkeep
+
+# Models (too large for git)
+*.safetensors
+*.ckpt
+*.pth
+*.pt
+models/
+!models/.gitkeep
+
+# Outputs
+outputs/
+*.mp4
+*.png
+*.jpg
+*.jpeg
+*.webp
+temp/
+
+# Environment
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/

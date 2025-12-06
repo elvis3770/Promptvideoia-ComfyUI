@@ -1,0 +1,161 @@
+{
+    "1": {
+        "inputs": {
+            "ckpt_name": "wan2.1_1.3b_fp16.safetensors"
+        },
+        "class_type": "CheckpointLoaderSimple",
+        "_meta": {
+            "title": "Load Checkpoint"
+        }
+    },
+    "2": {
+        "inputs": {
+            "vae_name": "wan2_vae_fp16.safetensors"
+        },
+        "class_type": "VAELoader",
+        "_meta": {
+            "title": "Load VAE"
+        }
+    },
+    "3": {
+        "inputs": {
+            "seed": 42,
+            "steps": 40,
+            "cfg": 7.5,
+            "sampler_name": "euler_ancestral",
+            "scheduler": "normal",
+            "denoise": 0.75,
+            "model": [
+                "1",
+                0
+            ],
+            "positive": [
+                "6",
+                0
+            ],
+            "negative": [
+                "7",
+                0
+            ],
+            "latent_image": [
+                "9",
+                0
+            ]
+        },
+        "class_type": "KSampler",
+        "_meta": {
+            "title": "KSampler I2V"
+        }
+    },
+    "4": {
+        "inputs": {
+            "samples": [
+                "3",
+                0
+            ],
+            "vae": [
+                "2",
+                0
+            ]
+        },
+        "class_type": "VAEDecode",
+        "_meta": {
+            "title": "VAE Decode"
+        }
+    },
+    "6": {
+        "inputs": {
+            "text": "A cinematic continuation of the previous scene",
+            "clip": [
+                "1",
+                1
+            ]
+        },
+        "class_type": "CLIPTextEncode",
+        "_meta": {
+            "title": "CLIP Text Encode (Prompt)"
+        }
+    },
+    "7": {
+        "inputs": {
+            "text": "blurry, low quality, distorted, ugly, watermark, text, sudden change",
+            "clip": [
+                "1",
+                1
+            ]
+        },
+        "class_type": "CLIPTextEncode",
+        "_meta": {
+            "title": "CLIP Text Encode (Negative)"
+        }
+    },
+    "8": {
+        "inputs": {
+            "filename_prefix": "wan21_i2v",
+            "fps": 8,
+            "images": [
+                "4",
+                0
+            ]
+        },
+        "class_type": "VHS_VideoCombine",
+        "_meta": {
+            "title": "Video Combine"
+        }
+    },
+    "9": {
+        "inputs": {
+            "pixels": [
+                "10",
+                0
+            ],
+            "vae": [
+                "2",
+                0
+            ]
+        },
+        "class_type": "VAEEncode",
+        "_meta": {
+            "title": "VAE Encode Reference Image"
+        }
+    },
+    "10": {
+        "inputs": {
+            "image": "reference_frame.png"
+        },
+        "class_type": "LoadImage",
+        "_meta": {
+            "title": "Load Reference Frame"
+        }
+    },
+    "11": {
+        "inputs": {
+            "strength": 0.97,
+            "conditioning": [
+                "6",
+                0
+            ],
+            "control_net": [
+                "12",
+                0
+            ],
+            "image": [
+                "10",
+                0
+            ]
+        },
+        "class_type": "ControlNetApply",
+        "_meta": {
+            "title": "Apply Reference Weight"
+        }
+    },
+    "12": {
+        "inputs": {
+            "control_net_name": "control_v11p_sd15_lineart.pth"
+        },
+        "class_type": "ControlNetLoader",
+        "_meta": {
+            "title": "ControlNet Loader"
+        }
+    }
+}

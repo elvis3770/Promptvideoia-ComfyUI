@@ -1,0 +1,118 @@
+{
+    "product": {
+        "name": "Perfume Cyberpunk Neon",
+        "description": "Fragancia futurista con notas de ozono y circuitos eléctricos"
+    },
+    "brand_guidelines": {
+        "mood": "futurista, misterioso, vibrante",
+        "color_palette": [
+            "neon purple",
+            "electric blue",
+            "deep black"
+        ],
+        "lighting_style": "neon lights, volumetric fog, dramatic shadows"
+    },
+    "subject": {
+        "description": "Frasco de perfume minimalista con iluminación neón"
+    },
+    "duration": 45,
+    "num_clips": 8,
+    "scenes": [
+        {
+            "scene_id": 1,
+            "name": "Cityscape Establishing",
+            "description": "Aerial shot of neon-lit cyberpunk city at night, rain reflections on wet streets",
+            "emotion": "mysterious, atmospheric",
+            "dialogue": "",
+            "duration": 6,
+            "camera_specs": {
+                "angle": "aerial wide",
+                "movement": "slow dolly forward"
+            }
+        },
+        {
+            "scene_id": 2,
+            "name": "Perfume Bottle Reveal",
+            "description": "Close-up of glowing purple perfume bottle emerging from neon mist",
+            "emotion": "intriguing, elegant",
+            "dialogue": "",
+            "duration": 6,
+            "camera_specs": {
+                "angle": "macro close-up",
+                "movement": "slow orbit around bottle"
+            }
+        },
+        {
+            "scene_id": 3,
+            "name": "Liquid Glow",
+            "description": "Extreme close-up of perfume liquid inside bottle, glowing like liquid neon",
+            "emotion": "mesmerizing, hypnotic",
+            "dialogue": "",
+            "duration": 5,
+            "camera_specs": {
+                "angle": "macro detail",
+                "movement": "static with subtle drift"
+            }
+        },
+        {
+            "scene_id": 4,
+            "name": "Hand Interaction",
+            "description": "Elegant hand reaching for perfume bottle, neon reflections on skin",
+            "emotion": "desire, sophistication",
+            "dialogue": "",
+            "duration": 6,
+            "camera_specs": {
+                "angle": "medium close-up",
+                "movement": "slow zoom in"
+            }
+        },
+        {
+            "scene_id": 5,
+            "name": "Spray Moment",
+            "description": "Perfume spray releasing glowing purple mist in slow motion",
+            "emotion": "satisfying, magical",
+            "dialogue": "",
+            "duration": 5,
+            "camera_specs": {
+                "angle": "close-up",
+                "movement": "high-speed slow motion"
+            }
+        },
+        {
+            "scene_id": 6,
+            "name": "Fragrance Trail",
+            "description": "Glowing perfume trail forming abstract neon patterns in the air",
+            "emotion": "ethereal, artistic",
+            "dialogue": "",
+            "duration": 6,
+            "camera_specs": {
+                "angle": "artistic mid-shot",
+                "movement": "smooth tracking"
+            }
+        },
+        {
+            "scene_id": 7,
+            "name": "Product Placement",
+            "description": "Perfume bottle centered on reflective black surface, neon city bokeh background",
+            "emotion": "premium, sophisticated",
+            "dialogue": "",
+            "duration": 5,
+            "camera_specs": {
+                "angle": "product hero shot",
+                "movement": "subtle dolly in"
+            }
+        },
+        {
+            "scene_id": 8,
+            "name": "Logo Reveal",
+            "description": "Brand logo glowing in neon purple, perfume bottle visible in soft focus",
+            "emotion": "confident, memorable",
+            "dialogue": "Cyberpunk Neon. El futuro tiene aroma.",
+            "duration": 6,
+            "camera_specs": {
+                "angle": "centered composition",
+                "movement": "static hold"
+            }
+        }
+    ]
+}
